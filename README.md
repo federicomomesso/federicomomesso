@@ -12,10 +12,10 @@ Todos están en línea: entrá y probalos.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://prosur.fastudio.com.ar"><img src="img/prosur.jpg" alt="Portada de la web de Prosur, inmobiliaria en Aldo Bonzi"></a>
-      <h3>Prosur</h3>
-      <p>Propuesta de diseño para una inmobiliaria de Aldo Bonzi. Cada casa se recorre por ambientes, con fotos grandes. Tiene buscador, mapa, favoritas y consulta por WhatsApp.</p>
-      <p><a href="https://prosur.fastudio.com.ar">Ver sitio</a> · <a href="https://github.com/federicomomesso/prosur">Código</a></p>
+      <a href="https://fastudio.com.ar"><img src="img/fastudio.jpg" alt="Portada de FAstudio: Webs hechas a medida, con una laptop 3D"></a>
+      <h3>FAstudio</h3>
+      <p>La web de mi estudio. Una laptop 3D se abre a medida que bajás la página y muestra los trabajos. Hecha con Three.js.</p>
+      <p><a href="https://fastudio.com.ar">Ver sitio</a> · <a href="https://github.com/federicomomesso/fastudio">Código</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://dpar.fastudio.com.ar"><img src="img/dpar.jpg" alt="Portada de Dpar Diseños, carpintería en Ramos Mejía"></a>
@@ -40,18 +40,49 @@ Todos están en línea: entrá y probalos.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://fastudio.com.ar"><img src="img/fastudio.jpg" alt="Portada de FAstudio: Webs hechas a medida, con una laptop 3D"></a>
-      <h3>FAstudio</h3>
-      <p>La web de mi estudio. Una laptop 3D se abre a medida que bajás la página y muestra los trabajos. Hecha con Three.js.</p>
-      <p><a href="https://fastudio.com.ar">Ver sitio</a> · <a href="https://github.com/federicomomesso/fastudio">Código</a></p>
+      <a href="https://canning-greens.fastudio.com.ar"><img src="img/canning-greens.jpg" alt="Portada de la propuesta para Canning Greens"></a>
+      <h3>Canning Greens</h3>
+      <p>Propuesta de landing para un barrio de lotes en Canning. El campo vacío se convierte en el barrio, en 3D, a medida que bajás la página.</p>
+      <p><a href="https://canning-greens.fastudio.com.ar">Ver sitio</a> · <a href="https://github.com/federicomomesso/canning-greens">Código</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>¿Tu negocio es el próximo?</h3>
-      <p>Te paso una propuesta con alcance, plazo y precio.</p>
-      <p><a href="https://fastudio.com.ar/#contacto">Pedir propuesta</a></p>
+      <a href="https://avio.fastudio.com.ar"><img src="img/avio.jpg" alt="Portada de la propuesta para Avío"></a>
+      <h3>Avío</h3>
+      <p>Propuesta para un café, cocina y vinos de Palermo. Un cartel 3D de estación de servicio, tomado de su marca, abre la página.</p>
+      <p><a href="https://avio.fastudio.com.ar">Ver sitio</a> · <a href="https://github.com/federicomomesso/avio">Código</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://mantra.fastudio.com.ar"><img src="img/mantra-estetica.jpg" alt="Portada de la propuesta para Mantra"></a>
+      <h3>Mantra</h3>
+      <p>Propuesta para un centro de estética de Neuquén. La flor del logo se abre en 3D y muestra las especialidades.</p>
+      <p><a href="https://mantra.fastudio.com.ar">Ver sitio</a> · <a href="https://github.com/federicomomesso/mantra-estetica">Código</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://eventos-malena.fastudio.com.ar"><img src="img/eventos-malena.jpg" alt="Portada de la propuesta para Eventos Malena"></a>
+      <h3>Eventos Malena</h3>
+      <p>Propuesta para un salón de fiestas de Salta. Muestra qué incluye el alquiler, cómo se acomoda la gente y permite consultar la fecha.</p>
+      <p><a href="https://eventos-malena.fastudio.com.ar">Ver sitio</a> · <a href="https://github.com/federicomomesso/eventos-malena">Código</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://deco-mendoza.fastudio.com.ar"><img src="img/deco-mendoza.jpg" alt="Portada de la propuesta para Deco Mendoza"></a>
+      <h3>Deco Mendoza</h3>
+      <p>Propuesta de catálogo para un negocio de lámparas y muebles de Mendoza. El pedido llega armado por WhatsApp.</p>
+      <p><a href="https://deco-mendoza.fastudio.com.ar">Ver sitio</a> · <a href="https://github.com/federicomomesso/deco-mendoza">Código</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://prosur.fastudio.com.ar"><img src="img/prosur.jpg" alt="Portada de la web de Prosur, inmobiliaria en Aldo Bonzi"></a>
+      <h3>Prosur</h3>
+      <p>Propuesta de diseño para una inmobiliaria de Aldo Bonzi. Cada casa se recorre por ambientes, con fotos grandes. Tiene buscador, mapa, favoritas y consulta por WhatsApp.</p>
+      <p><a href="https://prosur.fastudio.com.ar">Ver sitio</a> · <a href="https://github.com/federicomomesso/prosur">Código</a></p>
     </td>
   </tr>
 </table>
+
+**¿Tu negocio es el próximo?** Te paso una propuesta con alcance, plazo y precio. [Pedir propuesta](https://fastudio.com.ar/#contacto)
 
 ## Qué hago
 
