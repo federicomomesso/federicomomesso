@@ -1,7 +1,7 @@
 # Federico Momesso
 
 Diseño y programo **sitios web, landing pages y catálogos online** para comercios y emprendimientos.
-Son webs rápidas, que se ven bien en el celular y llevan al cliente a pedir presupuesto o a comprar por WhatsApp.
+Son webs rápidas, que se ven bien en el celular y llevan al cliente a pedir presupuesto o a comprar.
 
 Técnico en informática. Trabajo con mi estudio, [**FAstudio**](https://fastudio.com.ar).
 
